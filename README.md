@@ -1,5 +1,5 @@
 # -my-learning-system
-#goal learning   
+#daily goal learning   
 #seo learning
 # analytics learning
 #system thinking 
